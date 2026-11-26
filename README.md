@@ -53,6 +53,6 @@ This experiment showed me why a binary can exist at the correct path and still f
 | File | Purpose |
 | --- | --- |
 | `build.sh` | Assembles the root filesystem and creates `build-busybox.cpio`. |
-| `init` | Mounts `/proc`, prints the process list, and starts the guest shell. |
+| `init` | Giving a access to busybox interactive shell  |
 | `run.sh` | Boots the kernel and the generated archive in QEMU. |
 
