@@ -2,7 +2,7 @@
 
 A minimal Linux boot lab built with BusyBox, CPIO, and QEMU. 
 
-#How it works
+# How it works
 
 The kernel unpacks the initramfs and runs `/init` as PID 1. 
 Scripts mounts `/proc`, prints the process list, and opens an interactive BusyBox shell.
